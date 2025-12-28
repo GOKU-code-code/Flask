@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CapsuleCorp Users</title>
+</head>
+<body>
+
+    <h2>Enter Name & Email</h2>
+
+    <form method="POST">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <button type="submit">Save</button>
+    </form>
+
+    <hr>
+
+    <h2>Stored Users</h2>
+    <ul>
+        {% for user in users %}
+            <li>{{ user[0] }} — {{ user[1] }}</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
